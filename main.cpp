@@ -10,7 +10,7 @@ using namespace std;
 
 
 //Base class 
-class charger 
+class chargerrrrrr
 {
     public:
         
